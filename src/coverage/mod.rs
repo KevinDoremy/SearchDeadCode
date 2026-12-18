@@ -336,7 +336,7 @@ pub fn parse_coverage_file(path: &Path) -> Result<CoverageData> {
         return jacoco.parse(path);
     }
 
-    miette::bail!("Unknown coverage file format: {}", path.display())
+    miette::bail!("Unknown coverage file format: {}", path.display());
 }
 
 /// Parse multiple coverage files and merge results

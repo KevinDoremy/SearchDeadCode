@@ -865,13 +865,8 @@ impl DeepAnalyzer {
 
         // Check if in a debug/staging source set. A package named `debug`
         // under src/main (`com/app/debug/ShortcutHelper.kt`) ships in release.
-        if is_in_variant_source_set(&decl.location.file, "debug")
+        is_in_variant_source_set(&decl.location.file, "debug")
             || is_in_variant_source_set(&decl.location.file, "staging")
-        {
-            return true;
-        }
-
-        false
     }
 
     /// Check if declaration is a test helper pattern

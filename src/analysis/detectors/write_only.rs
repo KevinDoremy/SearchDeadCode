@@ -95,11 +95,7 @@ impl WriteOnlyDetector {
             "adapter",       // RecyclerView adapter
             "layoutManager", // RecyclerView layoutManager
         ];
-        if skip_names.contains(&decl.name.as_str()) {
-            return false;
-        }
-
-        true
+        !skip_names.contains(&decl.name.as_str())
     }
 }
 

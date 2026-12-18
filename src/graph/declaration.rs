@@ -327,14 +327,9 @@ impl Declaration {
 
         // Check for main function — Kotlin top-level, or Java's
         // public static void main (a Method, not a Function)
-        if self.name == "main"
+        self.name == "main"
             && (self.kind == DeclarationKind::Function
                 || (self.kind == DeclarationKind::Method && self.is_static))
-        {
-            return true;
-        }
-
-        false
     }
 
     /// Check if this declaration should be retained based on patterns
