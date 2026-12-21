@@ -33,7 +33,7 @@ petgraph = "0.8"
 # File discovery
 ignore = "0.4"
 globset = "0.4"
-walkdir = "2.5"
+walkdir = "3.0"
 
 # Parallelism
 rayon = "1.12"
